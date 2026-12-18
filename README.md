@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm RobinJ28889 🔥
 
-<!--
-**RobinJ28889/RobinJ28889** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · learning Portuguese
 
-Here are some ideas to get you started:
+- `Julia`
+- `Elixir`
+- `TypeScript & React`
+- `Scala`
+- `Python & FastAPI`
+- `Go & Docker`
+- `Go & PostgreSQL`
+- 🔭 Currently building a bot for personal use
+- ⚡ Into game dev and fermentation
+- 💬 Ask me about APIs
+- ⚡ I have rewritten this README more than once.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for stopping by!_
